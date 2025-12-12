@@ -1,0 +1,7 @@
+{
+  "name": "VisionTrueBMI",
+  "description": "A modern AI-powered web application that estimates BMI and body measurements from images using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
